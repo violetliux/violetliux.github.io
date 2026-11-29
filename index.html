@@ -1703,6 +1703,8 @@ h4,.or-change-text h4,.kc-opt-text h4,.folder h3,.ds-sec > h2,.ab-dlg-body h3,.a
 .lt-body{max-width:76cqi;margin:2cqi auto 0;font-family:var(--f-sans);font-size:var(--t-body-l);line-height:var(--lh-body-l);color:var(--japanese-violet)}
 .lt-sign{margin:auto 0 0;padding:30cqi 8cqi 11cqi;font-family:var(--f-serif);font-style:italic;font-size:clamp(.875rem,3.6cqi,1.1rem);line-height:1.2;letter-spacing:.01em;color:var(--japanese-violet)}
 .lt-cue{display:none}
+.lt-role{margin:0;font-family:var(--f-mono);font-size:var(--t-label);line-height:var(--lh-label);letter-spacing:.06em;text-transform:uppercase;color:var(--old-lavender);text-align:center}
+.lt.is-live .lt-role{position:absolute;left:0;right:0;top:clamp(16px,3vh,32px);z-index:6}
 /* live: the stage is pinned under the nav and JS moves each layer from the scroll position */
 .lt.is-live{height:340svh}
 .lt.is-live .lt-stage{position:sticky;top:var(--lt-top,0px);display:block;height:calc(100svh - var(--lt-top,0px));min-height:520px;padding:0;overflow:hidden}
@@ -1884,6 +1886,7 @@ h4,.or-change-text h4,.kc-opt-text h4,.folder h3,.ds-sec > h2,.ab-dlg-body h3,.a
   <!-- lt:start · Homepage hero as a letter: a sealed envelope that opens as you scroll, then the letter itself -->
   <section class="lt band" id="intro" aria-label="Introduction">
     <div class="lt-stage">
+      <p class="lt-role">UX designer · MFA, SCAD</p>
       <div class="lt-env">
         <div class="lt-back" aria-hidden="true"><span class="lt-liner"></span></div>
         <div class="lt-flap" aria-hidden="true"><span class="lt-flap-card"><span class="lt-flap-in"></span><span class="lt-flap-out"></span></span></div>
@@ -3696,7 +3699,7 @@ var SITE = {
 (function(){
   var sec = document.getElementById('intro'); if (!sec || !sec.classList.contains('lt')) return;
   var stage = sec.querySelector('.lt-stage'), env = sec.querySelector('.lt-env'), flap = sec.querySelector('.lt-flap');
-  var card = sec.querySelector('.lt-flap-card'), letter = sec.querySelector('.lt-letter'), cue = sec.querySelector('.lt-cue');
+  var card = sec.querySelector('.lt-flap-card'), letter = sec.querySelector('.lt-letter'), cue = sec.querySelector('.lt-cue'), role = sec.querySelector('.lt-role');
   var nav = document.querySelector('.nav'), reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   var photo = letter.querySelector('.lt-photo');
   var W = 0, H = 0, ew = 0, eh = 0, lw = 0, lh = 0, ov = 0, start = 0, travel = 1, frame = 0;
@@ -3705,7 +3708,7 @@ var SITE = {
   function mix(a, b, t){ return a + (b - a) * t; }
   function reset(){
     [env, card, letter].forEach(function(el){ el.style.transform = ''; });
-    env.style.opacity = ''; letter.style.clipPath = ''; flap.style.zIndex = ''; cue.style.opacity = '';
+    env.style.opacity = ''; letter.style.clipPath = ''; flap.style.zIndex = ''; cue.style.opacity = ''; role.style.opacity = '';
   }
   function measure(){
     var live = !reduce.matches;
@@ -3747,6 +3750,7 @@ var SITE = {
     var hide = Math.max(0, Math.min(lh + 80, (y + lh * s - (ey + 1)) / s));
     letter.style.clipPath = hide > 0 ? 'inset(-80px -80px ' + hide.toFixed(1) + 'px -80px)' : '';
     cue.style.opacity = (1 - ease(0, .1, p)).toFixed(3);
+    role.style.opacity = cue.style.opacity;
     sec.dataset.p = p.toFixed(3);
   }
   function schedule(){ if (!frame) frame = requestAnimationFrame(render); }
