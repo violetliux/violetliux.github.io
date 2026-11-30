@@ -1804,12 +1804,17 @@ main[tabindex="-1"]:focus{outline:none}
 @media (prefers-reduced-motion:reduce){.pc-pic,.pc-note,.pc-more span{transition:none}}
 /* pc:end */
 /* ==========================================================================
-   spf:start · Footer sign-off: a pen writes "Thanks for scrolling." above the footer line
+   spf:start · Footer sign-off: a pen writes "Let's connect." above the footer line
    ========================================================================== */
 .spf{--spf-pen-hi:#ffffff;--spf-pen-mid:#f4f0f2;--spf-pen-lo:#cfc6cc;--spf-pen-edge:#b2a7ae;position:relative;overflow:clip;container-type:inline-size;display:flex;flex-direction:column}
 .spf-main{display:flex;justify-content:center;padding:clamp(40px,6cqw,80px) 20px clamp(8px,1.5cqw,16px)}
 .spf-stage{position:relative;width:min(100%,calc(clamp(110px,14cqw,170px) * var(--spf-ar,2.4)));aspect-ratio:var(--spf-ar,2.4);touch-action:pan-y}
 .spf-stage[data-live]{cursor:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.spf-contact{display:grid;justify-items:center;gap:var(--sp-4);padding:var(--sp-4) 20px var(--sp-6);text-align:center}
+.spf-sub{margin:0;max-width:52ch;font-size:var(--t-body-l);line-height:var(--lh-body-l);color:var(--muted)}
+.page:has(main[data-view="home"]:not(.on)) .spf-sub{display:none}
+.spf-links{display:flex;flex-wrap:wrap;gap:var(--sp-3) var(--sp-6);align-items:center;justify-content:center;font-size:var(--t-small);line-height:var(--lh-small);color:var(--muted)}
 .spf-svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:visible}
 .spf-guide{transition:opacity .9s ease}
 .spf[data-signed] .spf-guide{opacity:0}
@@ -2063,29 +2068,6 @@ main[tabindex="-1"]:focus{outline:none}
   </section>
   <!-- msw:end -->
 
-  <section class="contact band" id="contact" aria-labelledby="contact-h">
-    <div class="wrap">
-      <div class="notebook">
-        <div class="notebook-text">
-          <h2 id="contact-h">Let's <em>connect</em>.</h2>
-          <p class="contact-sub">I'm open to opportunities in UX/UI design, UX research, and product design. I graduate in 2028 and I'm open to relocating.</p>
-          <div class="contact-links">
-            <div class="contact-primary">
-              <a class="contact-email" href="mailto:hiivioletli@gmail.com" data-site-text="email">hiivioletli@gmail.com</a>
-              <button type="button" class="btn btn--sm copy-btn" id="copy-email">Copy email</button>
-            </div>
-            <div class="contact-secondary">
-              <span class="hp-fl hp-fl--in"><a class="link" href="https://www.linkedin.com/in/xinpengli-violet" target="_blank" rel="noopener">LinkedIn ↗</a><span class="hp-pv hp-pv--in" aria-hidden="true"><img src="img/avatar.png" alt="" width="40" height="40"><span><b>Violet Li</b><span class="hp-pv-sub">Connect on LinkedIn ↗</span></span></span></span>
-              <span class="muted-note" id="resume-soon">Résumé PDF coming soon</span>
-              <span class="resume-links" id="resume-links" hidden><span class="hp-fl hp-fl--cv"><a class="link" id="resume-dl" href="#contact" download="Violet-Li-Resume.pdf">Download résumé ↓</a><span class="hp-pv hp-pv--cv" aria-hidden="true"><img src="img/resume-p1.jpg" alt="" width="510" height="660" loading="lazy"><span class="hp-pv-sub">Download résumé · PDF ↓</span></span></span></span>
-            </div>
-          </div>
-          <span class="clock" id="clock" hidden>Currently in <span data-site-text="city"></span> · <b id="clock-time"></b></span>
-        </div>
-        <figure class="polaroid notebook-photo"><img src="img/portrait-contact.jpg" alt="Portrait of Violet in a black shirt, seated beneath a candle chandelier by a wrought-iron balustrade" width="720" height="900" loading="lazy"><figcaption>see you soon</figcaption></figure>
-      </div>
-    </div>
-  </section>
 </main>
 
 <!-- ======================= ABOUT (structure from Violet's Notion doc) ======================= -->
@@ -2152,11 +2134,6 @@ main[tabindex="-1"]:focus{outline:none}
 </svg></span></button><button type="button" class="ab-item ab-item--card " style="--x:63;--y:61;--w:12;--r:-6;--mx:5;--my:87.6;--mw:35;--mr:-5;--z:5" data-ab="card" aria-haspopup="dialog" aria-label="My business card"><span class="ab-art"><span class="ab-cardimg"><img src="img/ab-card-front.jpg" alt="" width="1500" height="857" loading="lazy"></span></span></button><div class="ab-item ab-item--postit ab-deco " style="--x:80;--y:64;--w:10;--r:7;--mx:0;--my:55;--mw:23;--mr:-8;--z:6" aria-hidden="true"><span class="ab-art"><svg class="ab-svg" viewBox="0 0 160 160" aria-hidden="true"><path d="M4 4h152v140c-30 0-48 4-60 12H4Z" fill="#EFE2A2"/><path d="M96 156c4-12 24-14 60-12" fill="#E2D38C"/><rect x="4" y="4" width="152" height="18" fill="#E8DA92"/>
 <g font-family="Libre Baskerville,Georgia,serif" font-style="italic" fill="#3B3236"><text x="16" y="50" font-size="19">research,</text><text x="16" y="76" font-size="19">design, test,</text><text x="16" y="102" font-size="19">refine ✓</text></g></svg></span></div><button type="button" class="ab-item ab-item--postcard " style="--x:35;--y:66;--w:18;--r:-5;--mx:50;--my:89;--mw:46;--mr:6;--z:6" data-ab="postcard" aria-haspopup="dialog" aria-label="My postcard"><span class="ab-art"><span class="ab-pcimg"><img src="img/ab-postcard-front.png" alt="" width="600" height="384" loading="lazy"></span></span></button></div>
     <div class="ab-desk-foot"><button type="button" class="btn btn--sm ab-tidy">Tidy the desk <span aria-hidden="true">↺</span></button></div>
-  </div></section>
-  <section class="ab-contact"><div class="wrap">
-    <h2>Say <em>hello</em>.</h2>
-    <p>If you’d like to talk about design or a potential opportunity, I’d love to hear from you.</p>
-    <div class="ab-contact-links"><span class="hp-fl hp-fl--mail"><a class="link" href="mailto:hiivioletli@gmail.com">Email me ↗</a><span class="hp-pv hp-pv--mail" aria-hidden="true"><b>Say hello</b><span class="hp-pv-sub" data-site-text="email">hiivioletli@gmail.com</span></span></span><span class="hp-fl hp-fl--in"><a class="link" href="https://www.linkedin.com/in/xinpengli-violet" target="_blank" rel="noopener">LinkedIn ↗</a><span class="hp-pv hp-pv--in" aria-hidden="true"><img src="img/avatar.png" alt="" width="40" height="40"><span><b>Violet Li</b><span class="hp-pv-sub">Connect on LinkedIn ↗</span></span></span></span><span class="hp-fl hp-fl--cv"><a class="link" href="files/Violet-Li-Resume.pdf" download="Violet-Li-Resume.pdf">Download résumé ↓</a><span class="hp-pv hp-pv--cv" aria-hidden="true"><img src="img/resume-p1.jpg" alt="" width="510" height="660" loading="lazy"><span class="hp-pv-sub">Download résumé · PDF ↓</span></span></span></div>
   </div></section>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="ab-i-figma" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#1E1E1E"/><path d="M32 14h-6a6 6 0 0 0 0 12h6Z" fill="#F24E1E"/><path d="M32 14h6a6 6 0 0 1 0 12h-6Z" fill="#FF7262"/><path d="M32 26h-6a6 6 0 0 0 0 12h6Z" fill="#A259FF"/><circle cx="38" cy="32" r="6" fill="#1ABCFE"/><path d="M32 38h-6a6 6 0 1 0 6 6Z" fill="#0ACF83"/></symbol>
@@ -2287,10 +2264,6 @@ main[tabindex="-1"]:focus{outline:none}
       </div>
     </form>
   </div></section>
-
-  <nav class="pg-foot" aria-label="Contact"><div class="wrap">
-    <span class="hp-fl hp-fl--mail"><a class="link" href="mailto:hiivioletli@gmail.com">Email me ↗</a><span class="hp-pv hp-pv--mail" aria-hidden="true"><b>Say hello</b><span class="hp-pv-sub" data-site-text="email">hiivioletli@gmail.com</span></span></span><span class="hp-fl hp-fl--in"><a class="link" href="https://www.linkedin.com/in/xinpengli-violet" target="_blank" rel="noopener">LinkedIn ↗</a><span class="hp-pv hp-pv--in" aria-hidden="true"><img src="img/avatar.png" alt="" width="40" height="40"><span><b>Violet Li</b><span class="hp-pv-sub">Connect on LinkedIn ↗</span></span></span></span><span class="hp-fl hp-fl--cv"><a class="link" href="files/Violet-Li-Resume.pdf" download="Violet-Li-Resume.pdf">Download résumé ↓</a><span class="hp-pv hp-pv--cv" aria-hidden="true"><img src="img/resume-p1.jpg" alt="" width="510" height="660" loading="lazy"><span class="hp-pv-sub">Download résumé · PDF ↓</span></span></span>
-  </div></nav>
 
   <dialog id="pg-lb" aria-label="Enlarged image">
     <div class="pg-lb-bar">
@@ -3183,12 +3156,17 @@ main[tabindex="-1"]:focus{outline:none}
   </div></div>
 </main>
 
-<footer class="foot band spf">
+<footer class="foot band spf" id="contact" aria-labelledby="contact-h">
   <div class="spf-main">
     <div class="spf-stage">
-      <svg class="spf-svg" role="img" aria-label="Signature: Thanks for scrolling."></svg>
+      <h2 class="sr-only" id="contact-h">Let's connect.</h2>
+      <svg class="spf-svg" aria-hidden="true"></svg>
       <button type="button" class="spf-again" aria-label="Sign again"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8a5.5 5.5 0 1 0 1.7-4"/><path d="M2.2 1.8v2.6h2.6"/></svg>Sign again</button>
     </div>
+  </div>
+  <div class="spf-contact">
+    <p class="spf-sub">I'm open to opportunities in UX/UI design, UX research, and product design. I graduate in 2028 and I'm open to relocating.</p>
+    <nav class="spf-links" aria-label="Contact"><span class="hp-fl hp-fl--mail"><a class="link" href="mailto:hiivioletli@gmail.com">Email me</a><span class="hp-pv hp-pv--mail" aria-hidden="true"><b>Say hello</b><span class="hp-pv-sub" data-site-text="email">hiivioletli@gmail.com</span></span></span><span class="hp-fl hp-fl--in"><a class="link" href="https://www.linkedin.com/in/xinpengli-violet" target="_blank" rel="noopener">LinkedIn</a><span class="hp-pv hp-pv--in" aria-hidden="true"><img src="img/avatar.png" alt="" width="40" height="40"><span><b>Violet Li</b><span class="hp-pv-sub">Connect on LinkedIn ↗</span></span></span></span><span class="hp-fl hp-fl--cv"><a class="link" id="resume-dl" href="files/Violet-Li-Resume.pdf" download="Violet-Li-Resume.pdf">Download résumé</a><span class="hp-pv hp-pv--cv" aria-hidden="true"><img src="img/resume-p1.jpg" alt="" width="510" height="660" loading="lazy"><span class="hp-pv-sub">Download résumé · PDF ↓</span></span></span></nav>
   </div>
   <div class="wrap"><span>Violet Li © 2026</span><span class="spf-stamp" role="status"></span></div>
 </footer>
@@ -3217,17 +3195,14 @@ var SITE = {
     var v = SITE[el.dataset.siteText]; if (v) el.textContent = v;
   });
   var btn = document.getElementById('copy-email');
-  btn.addEventListener('click', function(){
-    if (!btn) return;
+  if (btn) btn.addEventListener('click', function(){
     var done = function(){ btn.dataset.state = 'copied'; btn.textContent = 'Copied!'; setTimeout(function(){ btn.dataset.state = ''; btn.textContent = 'Copy email'; }, 1800); };
     try { navigator.clipboard.writeText(SITE.email).then(done, function(){ btn.textContent = SITE.email; }); } catch(e) { btn.textContent = SITE.email; }
   });
   if (SITE.resume) {
-    document.getElementById('resume-soon').hidden = true;
-    document.getElementById('resume-links').hidden = false;
-    document.getElementById('resume-dl').href = SITE.resume;
+    var dl = document.getElementById('resume-dl'); if (dl) dl.href = SITE.resume;
   }
-  if (SITE.city && SITE.timeZone) {
+  if (SITE.city && SITE.timeZone && document.getElementById('clock')) {
     var clock = document.getElementById('clock'), t = document.getElementById('clock-time');
     var tick = function(){ try { t.textContent = new Date().toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit', timeZone: SITE.timeZone}); } catch(e){} };
     tick(); setInterval(tick, 30000); clock.hidden = false;
@@ -3806,14 +3781,14 @@ var SITE = {
   measure();
 })();
 /* lt:end */
-/* spf:start · Footer sign-off: a pen writes "Thanks for scrolling." when the footer comes into view, then rests; after that you can write with it.
+/* spf:start · Footer sign-off: a pen writes "Let's connect." when the footer comes into view, then rests; after that you can write with it.
    Ported to plain JS from the Signature Pen Footer component. Handwriting glyphs derived from EMS Allure
    (Sheldon B. Michaels, SVG by Windell H. Oskay), after Allura by Rob Leuschke, TypeSETit, all SIL Open Font License 1.1. */
 (function(){
   var root = document.querySelector('.spf'); if (!root) return;
   var stage = root.querySelector('.spf-stage'), svg = root.querySelector('.spf-svg'), again = root.querySelector('.spf-again'), stampEl = root.querySelector('.spf-stamp');
-  var WORD = 'Thanks for scrolling.', DURATION = 3.6;
-  var GLYPHS = {".":[224, "145 63 129 38"],"T":[554, "57 378 9 425 -3 501 38 592 113 646 198 677 287 690 466 687 639 665 806 662 860 674 825 690 743 580 734 539 728 485 743 463|529 570 450 539 391 476 324 353 239 205 180 66 180 25 198 0 230 22 268 63"],"a":[526, "495 183 457 132 406 79 331 32 271 19 243 63 255 142 296 274 277 243 176 145 69 57 -19 19 -63 66 -57 154 35 261 148 331 230 356 312 356 324 343"],"c":[346, "243 306 239 350 198 365 101 328 -16 208 -47 170 -72 110 -66 66 -47 25 57 16 186 57 268 123 315 183"],"f":[334, "-110 -365 -60 -321 9 -94 104 154 198 369 277 517 328 617 419 696 466 718 523 696 507 598 406 444 290 321 220 261 173 220 117 192 25 183 28 208 208 205 306 217"],"g":[469, "306 350 195 353 69 287 -16 205 -57 164 -79 110 -60 57 -19 19 91 69 176 158 265 252 287 274 318 274 164 -85 35 -331 -22 -381 -72 -410 -117 -416 -167 -381 -148 -280 -79 -220 22 -132 85 -88 258 22 369 110 438 183"],"h":[561, "-31 183 113 315 343 482 447 605 469 702 394 718 324 662 255 586 180 457 101 309 13 32 110 148 192 252 287 315 328 334 350 312 340 261 290 183 261 76 284 19 350 19 413 63 482 129 529 183"],"i":[249, "-31 183 38 236 60 328 -38 85 -19 22 54 6 132 69 183 129 217 183|123 476 95 438"],"k":[356, "-31 183 32 252 98 337|73 356 158 356 271 428 381 542 438 627 450 696 406 728 318 696 249 617 183 498 126 394 19 139 -19 13 25 54 113 173 214 284 290 343 340 346|139 249 186 44 258 -85 362 -148 428 -148 457 -120 460 -101 457 -66"],"l":[261, "-25 176 91 265 239 428 346 589 394 662 381 709 312 718 243 674 148 532 41 340 -28 198 -50 85 -22 25 44 19 120 54 195 132 230 183"],"n":[580, "148 328 41 25 183 186 271 280 334 318 381 337 394 312 331 195 290 101 293 47 328 16 387 25 450 69 513 132 548 183"],"o":[391, "195 337 142 365 66 315 -6 233 -41 161 -57 76 13 9 101 41 183 110 230 208 239 246 239 284 220 284|167 158 183 101 214 72 255 76 296 110 359 183"],"r":[369, "-31 183 35 287 154 463 47 391 47 365 60 356 258 353 145 214 82 101 98 22 186 28 296 132 337 183"],"s":[302, "-31 183 9 217 35 261 66 328 117 394 249 447 293 454 343 444 350 413 343 381 328 365|54 274 73 233 161 183 198 135 195 88 151 35 79 -6 32 -28 -25 -31 -35 -19 -35 16 -16 35"]};
+  var WORD = "Let's connect.", DURATION = 3.6;
+  var GLYPHS = {".":[224, "145 63 129 38"],"'":[173, "98 551 79 400"],"L":[617, "230 126 239 126 425 202 589 337 687 510 702 624|709 624 671 702 605 721 498 680 410 567 346 369 249 88 214 -6 176 -69 145 -107 126 -120|123 82 6 50 19 82 135 41 302 -76 435 -151 583 -211 750 -202 819 -151 838 -120 841 -57"],"e":[346, "66 170 148 211 217 249 252 306 239 350 180 356 63 287 16 252 -35 192 -66 139 -72 88 -50 44 32 9 170 44 214 82 277 135 315 183"],"t":[290, "-31 183 19 224 54 261 110 337 183 457 217 510 183 517 9 151 -6 66 19 22 98 28 192 110 258 183|54 346 258 356"],"T":[554, "57 378 9 425 -3 501 38 592 113 646 198 677 287 690 466 687 639 665 806 662 860 674 825 690 743 580 734 539 728 485 743 463|529 570 450 539 391 476 324 353 239 205 180 66 180 25 198 0 230 22 268 63"],"a":[526, "495 183 457 132 406 79 331 32 271 19 243 63 255 142 296 274 277 243 176 145 69 57 -19 19 -63 66 -57 154 35 261 148 331 230 356 312 356 324 343"],"c":[346, "243 306 239 350 198 365 101 328 -16 208 -47 170 -72 110 -66 66 -47 25 57 16 186 57 268 123 315 183"],"f":[334, "-110 -365 -60 -321 9 -94 104 154 198 369 277 517 328 617 419 696 466 718 523 696 507 598 406 444 290 321 220 261 173 220 117 192 25 183 28 208 208 205 306 217"],"g":[469, "306 350 195 353 69 287 -16 205 -57 164 -79 110 -60 57 -19 19 91 69 176 158 265 252 287 274 318 274 164 -85 35 -331 -22 -381 -72 -410 -117 -416 -167 -381 -148 -280 -79 -220 22 -132 85 -88 258 22 369 110 438 183"],"h":[561, "-31 183 113 315 343 482 447 605 469 702 394 718 324 662 255 586 180 457 101 309 13 32 110 148 192 252 287 315 328 334 350 312 340 261 290 183 261 76 284 19 350 19 413 63 482 129 529 183"],"i":[249, "-31 183 38 236 60 328 -38 85 -19 22 54 6 132 69 183 129 217 183|123 476 95 438"],"k":[356, "-31 183 32 252 98 337|73 356 158 356 271 428 381 542 438 627 450 696 406 728 318 696 249 617 183 498 126 394 19 139 -19 13 25 54 113 173 214 284 290 343 340 346|139 249 186 44 258 -85 362 -148 428 -148 457 -120 460 -101 457 -66"],"l":[261, "-25 176 91 265 239 428 346 589 394 662 381 709 312 718 243 674 148 532 41 340 -28 198 -50 85 -22 25 44 19 120 54 195 132 230 183"],"n":[580, "148 328 41 25 183 186 271 280 334 318 381 337 394 312 331 195 290 101 293 47 328 16 387 25 450 69 513 132 548 183"],"o":[391, "195 337 142 365 66 315 -6 233 -41 161 -57 76 13 9 101 41 183 110 230 208 239 246 239 284 220 284|167 158 183 101 214 72 255 76 296 110 359 183"],"r":[369, "-31 183 35 287 154 463 47 391 47 365 60 356 258 353 145 214 82 101 98 22 186 28 296 132 337 183"],"s":[302, "-31 183 9 217 35 261 66 328 117 394 249 447 293 454 343 444 350 413 343 381 328 365|54 274 73 233 161 183 198 135 195 88 151 35 79 -6 32 -28 -25 -31 -35 -19 -35 16 -16 35"]};
   var ASCENT = 800, SPACE = 378, JOIN = 16, NIB = 26, CONE = 300, RAD = 74, ANGLE = -31, NS = 'http://www.w3.org/2000/svg';
   function r1(v){ return Math.round(v * 10) / 10; }
   function smoothCubics(pts){
